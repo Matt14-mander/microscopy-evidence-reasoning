@@ -1,0 +1,4 @@
+﻿condition,n_pairs,n_groups,baseline_minus_condition_pp,ci_status,both_correct,baseline_only_correct,condition_only_correct,both_incorrect,n_both_answered,n_answer_changed,ci95_low_pp,ci95_high_pp,raw_ci95_low_pp,raw_ci95_high_pp
+text_only,50,45,4.0,percentile_group_bootstrap,22,2,0,26,50,3,0.0,10.204081632653061,0.0,10.204081632653061
+blur,50,45,2.0,percentile_group_bootstrap,23,1,0,26,50,2,0.0,6.25,0.0,6.25
+resolution,50,45,0.0,degenerate_do_not_infer_equivalence,24,0,0,26,50,1,,,0.0,0.0
