@@ -1,0 +1,19 @@
+{
+  "status": "complete",
+  "artifacts_sha256": {
+    "confidence_distribution.pdf": "9ee80a8661eec6ce7b3b7362cf1493bbcf54b42d879749943d663013c05c9546",
+    "confidence_distribution.png": "b3ba15549168ce84e4ecd79299d139c65bf1902f9deb4db1cdb88748a2e77a20",
+    "high_confidence.csv": "a1c51d85d13b72f8467b3a44fac3ac62a5e5a0f19b94c3150b3cde516b04b56a",
+    "high_confidence_errors.csv": "14e0a35f07227a46e6ec42eda5be197512c8ccba2818328958fe512a5a891a5d",
+    "high_confidence_errors.pdf": "09cbc1019fe19735e1f1bdd9c6655aa8b64c8493d584cae56ecb4100bad7cb36",
+    "high_confidence_errors.png": "dad91f69045c309084f1fd29814858b41787eb4da1fd344aadcb6a90b0167346",
+    "prediction_scores.csv": "466744506d555303c22ffb56b40304c6c0e18d58d6214f456ea610a07eb0b451",
+    "report.json": "408d8e5d68279e0d9072fc80a6d9007f67de83d8e6b345b66ac7d52e4bd2c006",
+    "report.md": "ced6a8461223ab532c70fcb816def08c27bcda7528c550a5c3aae5344b7064e7",
+    "risk_coverage.csv": "00045d215f87762bd0f7da3d66985fd90ed84b546287e2110d5d87396122d3e9",
+    "risk_coverage.pdf": "783b88cedd699578fcce79b62c38564807864a48aa7829c7e1e86d6f94d70e75",
+    "risk_coverage.png": "301cb24a5f5b367a3072309eebefb1636737aa9b80836cb5a8766b26e6469333",
+    "score_distribution.csv": "ef02bf3d2266611f6538268285eeaa68e309447194185e69c7142cc992285adc",
+    "summary.csv": "a75634dff7f4d0c976a3a35705067fcb66ae939e0e0fdf1c718c7d9bbc3a86c4"
+  }
+}

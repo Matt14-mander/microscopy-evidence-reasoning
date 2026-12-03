@@ -167,6 +167,14 @@ confidence 是模型自报信心，尚不提取 token log-probabilities。指标
 
 配对比较严格按样本 ID 对齐，要求集合和标签一致。`accuracy_delta = intervention - baseline`；95% CI 采用 percentile bootstrap，有 `key_image` 时按图像组重采样，无分组时按问题重采样。McNemar 为双侧精确检验，其独立问题对假设不处理共享图像相关性；多条件的多重比较校正尚未实现。图像组很少的演示 CI 不具有研究解释价值。
 
+## 已有预测的置信度分析
+
+**2026-12-03：**已对全部 824 条开发预测完成高信心错误统计、正误信心分布和同分整批处理的风险–覆盖率曲线，无新增模型调用。基线信心 ≥0.90 时只保留 43/206 题，仍错 18 题；四条件正确性 AUROC 为 0.527–0.555，描述性排序能力较弱。见 [完整报告与图表](docs/reports/confidence206-2026-12-03/report.md) 和 [统计口径与后续实验](docs/CONFIDENCE_ANALYSIS.md)。这是外部信心阈值筛选，尚不是主动弃答实验。
+
+```powershell
+.\scripts\python.ps1 -m src.evaluation.confidence_report --output outputs/reports/confidence206-new
+```
+
 ## 复现与扩展
 
 1. 固定代码 commit、数据集 commit、区域标注版本、模型 checkpoint 和推理配置，记录硬件与服务端版本。
