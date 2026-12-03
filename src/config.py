@@ -37,9 +37,12 @@ def load_config(path, seen=None):
 
 def validate_config(config):
     allowed = {"seed", "data", "model", "inference", "conditions", "output_dir", "cache_dir", "evaluation", "protocol",
-               "study_preprocessing", "input_audit"}
+               "study_preprocessing", "input_audit", "reference_input_audit"}
     if set(config) - allowed:
         raise ValueError(f"Unknown configuration keys: {set(config) - allowed}")
+    if "reference_input_audit" in config:
+        if not isinstance(config["reference_input_audit"], str) or not config["reference_input_audit"] or not config.get("input_audit"):
+            raise ValueError("reference_input_audit requires a path and an input_audit")
     from src.models.protocols import resolve_protocol
     resolve_protocol(config.get("protocol"))
     for key in ("data", "model", "conditions", "output_dir", "cache_dir"):

@@ -1,0 +1,1485 @@
+{
+  "schema_version": 1,
+  "partition": "dev",
+  "split_id": "3f3e47178ddbc3f33b548b80711ebce9a6dc80ab8b6f6ba1ee906423436f7e98",
+  "data_sha256": "79e0208819e1b6b527d3328d1650945215a4ec7f62e2fbc092ec92cdacde6875",
+  "seed": 42,
+  "algorithm": "largest-remainder task x single/multi quotas; reserve max-image-count sample; greedy group coverage; seeded tie-break",
+  "selection_uses_labels_or_predictions": false,
+  "stress_sample_id": "778",
+  "stratum_counts_dev": {
+    "experiment_proposal/multi": 19,
+    "experiment_proposal/single": 27,
+    "hypothesis_gen/multi": 33,
+    "hypothesis_gen/single": 47,
+    "perception/multi": 34,
+    "perception/single": 46
+  },
+  "stratum_quotas": {
+    "experiment_proposal/multi": 19,
+    "experiment_proposal/single": 27,
+    "hypothesis_gen/multi": 33,
+    "hypothesis_gen/single": 47,
+    "perception/multi": 34,
+    "perception/single": 46
+  },
+  "sample_ids": [
+    "0",
+    "100",
+    "1009",
+    "101",
+    "1010",
+    "1011",
+    "1012",
+    "1013",
+    "1014",
+    "1032",
+    "1034",
+    "127",
+    "128",
+    "129",
+    "130",
+    "137",
+    "138",
+    "139",
+    "140",
+    "146",
+    "147",
+    "148",
+    "149",
+    "156",
+    "157",
+    "158",
+    "159",
+    "160",
+    "161",
+    "2",
+    "205",
+    "206",
+    "207",
+    "208",
+    "209",
+    "210",
+    "211",
+    "212",
+    "213",
+    "214",
+    "221",
+    "223",
+    "224",
+    "225",
+    "226",
+    "227",
+    "228",
+    "229",
+    "230",
+    "231",
+    "232",
+    "242",
+    "243",
+    "244",
+    "245",
+    "246",
+    "331",
+    "332",
+    "333",
+    "334",
+    "335",
+    "345",
+    "346",
+    "347",
+    "348",
+    "361",
+    "363",
+    "364",
+    "365",
+    "385",
+    "386",
+    "389",
+    "390",
+    "4",
+    "426",
+    "427",
+    "428",
+    "429",
+    "430",
+    "431",
+    "432",
+    "433",
+    "434",
+    "475",
+    "476",
+    "477",
+    "478",
+    "479",
+    "485",
+    "486",
+    "487",
+    "488",
+    "489",
+    "490",
+    "491",
+    "492",
+    "493",
+    "494",
+    "495",
+    "496",
+    "497",
+    "498",
+    "508",
+    "509",
+    "510",
+    "511",
+    "512",
+    "548",
+    "549",
+    "561",
+    "562",
+    "563",
+    "564",
+    "565",
+    "600",
+    "601",
+    "602",
+    "603",
+    "634",
+    "635",
+    "636",
+    "637",
+    "638",
+    "639",
+    "640",
+    "641",
+    "642",
+    "643",
+    "644",
+    "645",
+    "646",
+    "647",
+    "648",
+    "649",
+    "650",
+    "651",
+    "652",
+    "665",
+    "666",
+    "667",
+    "708",
+    "709",
+    "714",
+    "715",
+    "716",
+    "717",
+    "718",
+    "719",
+    "720",
+    "725",
+    "726",
+    "727",
+    "728",
+    "729",
+    "741",
+    "742",
+    "743",
+    "744",
+    "748",
+    "749",
+    "767",
+    "768",
+    "769",
+    "770",
+    "771",
+    "778",
+    "779",
+    "780",
+    "781",
+    "782",
+    "829",
+    "830",
+    "831",
+    "832",
+    "833",
+    "848",
+    "849",
+    "850",
+    "851",
+    "869",
+    "870",
+    "871",
+    "872",
+    "873",
+    "883",
+    "884",
+    "885",
+    "907",
+    "908",
+    "940",
+    "941",
+    "942",
+    "943",
+    "957",
+    "958",
+    "959",
+    "960",
+    "961",
+    "97",
+    "98",
+    "987",
+    "988",
+    "989",
+    "99",
+    "990",
+    "991"
+  ],
+  "samples": [
+    {
+      "sample_id": "0",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "fa4257501f3cb0bae6b51ac75d08c2d2cd6b22112b86308680c2be21cd9a6ef7"
+    },
+    {
+      "sample_id": "100",
+      "task": "experiment_proposal",
+      "n_images": 1,
+      "group_id": "dee143302e1e96d6a35d7f42794552d2d28d9b2e058346da6c6324011b950385"
+    },
+    {
+      "sample_id": "1009",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "dd1e978c2eb8b7fbbe992bb03fd74d24d131bb05ba1c1a278aef44f1e42a74c9"
+    },
+    {
+      "sample_id": "101",
+      "task": "experiment_proposal",
+      "n_images": 1,
+      "group_id": "dee143302e1e96d6a35d7f42794552d2d28d9b2e058346da6c6324011b950385"
+    },
+    {
+      "sample_id": "1010",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "dd1e978c2eb8b7fbbe992bb03fd74d24d131bb05ba1c1a278aef44f1e42a74c9"
+    },
+    {
+      "sample_id": "1011",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "dd1e978c2eb8b7fbbe992bb03fd74d24d131bb05ba1c1a278aef44f1e42a74c9"
+    },
+    {
+      "sample_id": "1012",
+      "task": "experiment_proposal",
+      "n_images": 1,
+      "group_id": "dd1e978c2eb8b7fbbe992bb03fd74d24d131bb05ba1c1a278aef44f1e42a74c9"
+    },
+    {
+      "sample_id": "1013",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "dd1e978c2eb8b7fbbe992bb03fd74d24d131bb05ba1c1a278aef44f1e42a74c9"
+    },
+    {
+      "sample_id": "1014",
+      "task": "experiment_proposal",
+      "n_images": 1,
+      "group_id": "dd1e978c2eb8b7fbbe992bb03fd74d24d131bb05ba1c1a278aef44f1e42a74c9"
+    },
+    {
+      "sample_id": "1032",
+      "task": "perception",
+      "n_images": 4,
+      "group_id": "272d308ebe01876f32cb5d4e9b2983288b9dd18a00cc8134063580773c708c96"
+    },
+    {
+      "sample_id": "1034",
+      "task": "hypothesis_gen",
+      "n_images": 4,
+      "group_id": "272d308ebe01876f32cb5d4e9b2983288b9dd18a00cc8134063580773c708c96"
+    },
+    {
+      "sample_id": "127",
+      "task": "hypothesis_gen",
+      "n_images": 4,
+      "group_id": "348d1043cfd86b24e3ee50668bed87c183f1b88c59f488ad7db004c84455740a"
+    },
+    {
+      "sample_id": "128",
+      "task": "perception",
+      "n_images": 4,
+      "group_id": "348d1043cfd86b24e3ee50668bed87c183f1b88c59f488ad7db004c84455740a"
+    },
+    {
+      "sample_id": "129",
+      "task": "experiment_proposal",
+      "n_images": 4,
+      "group_id": "348d1043cfd86b24e3ee50668bed87c183f1b88c59f488ad7db004c84455740a"
+    },
+    {
+      "sample_id": "130",
+      "task": "hypothesis_gen",
+      "n_images": 4,
+      "group_id": "348d1043cfd86b24e3ee50668bed87c183f1b88c59f488ad7db004c84455740a"
+    },
+    {
+      "sample_id": "137",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "be6b32f545a62d68780eba811c64fc20d18f205c1881c6fa17900fb3b9794f4d"
+    },
+    {
+      "sample_id": "138",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "be6b32f545a62d68780eba811c64fc20d18f205c1881c6fa17900fb3b9794f4d"
+    },
+    {
+      "sample_id": "139",
+      "task": "experiment_proposal",
+      "n_images": 1,
+      "group_id": "be6b32f545a62d68780eba811c64fc20d18f205c1881c6fa17900fb3b9794f4d"
+    },
+    {
+      "sample_id": "140",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "be6b32f545a62d68780eba811c64fc20d18f205c1881c6fa17900fb3b9794f4d"
+    },
+    {
+      "sample_id": "146",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "e7fa7b38589c3cdfdbf74514de97dc3972febca0662e87fc6aebaa5410d2e035"
+    },
+    {
+      "sample_id": "147",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "e7fa7b38589c3cdfdbf74514de97dc3972febca0662e87fc6aebaa5410d2e035"
+    },
+    {
+      "sample_id": "148",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "e7fa7b38589c3cdfdbf74514de97dc3972febca0662e87fc6aebaa5410d2e035"
+    },
+    {
+      "sample_id": "149",
+      "task": "experiment_proposal",
+      "n_images": 1,
+      "group_id": "e7fa7b38589c3cdfdbf74514de97dc3972febca0662e87fc6aebaa5410d2e035"
+    },
+    {
+      "sample_id": "156",
+      "task": "perception",
+      "n_images": 3,
+      "group_id": "c1e60759f8369a1f32a183da14c6b2042e364a42a353965ad7f294374c063034"
+    },
+    {
+      "sample_id": "157",
+      "task": "hypothesis_gen",
+      "n_images": 3,
+      "group_id": "c1e60759f8369a1f32a183da14c6b2042e364a42a353965ad7f294374c063034"
+    },
+    {
+      "sample_id": "158",
+      "task": "experiment_proposal",
+      "n_images": 3,
+      "group_id": "c1e60759f8369a1f32a183da14c6b2042e364a42a353965ad7f294374c063034"
+    },
+    {
+      "sample_id": "159",
+      "task": "perception",
+      "n_images": 3,
+      "group_id": "c1e60759f8369a1f32a183da14c6b2042e364a42a353965ad7f294374c063034"
+    },
+    {
+      "sample_id": "160",
+      "task": "perception",
+      "n_images": 3,
+      "group_id": "c1e60759f8369a1f32a183da14c6b2042e364a42a353965ad7f294374c063034"
+    },
+    {
+      "sample_id": "161",
+      "task": "perception",
+      "n_images": 3,
+      "group_id": "c1e60759f8369a1f32a183da14c6b2042e364a42a353965ad7f294374c063034"
+    },
+    {
+      "sample_id": "2",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "fa4257501f3cb0bae6b51ac75d08c2d2cd6b22112b86308680c2be21cd9a6ef7"
+    },
+    {
+      "sample_id": "205",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "6c616d07457e3bdb8021e00ac970fdc3d467383f650bc01cc676c0258ae56c7c"
+    },
+    {
+      "sample_id": "206",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "6c616d07457e3bdb8021e00ac970fdc3d467383f650bc01cc676c0258ae56c7c"
+    },
+    {
+      "sample_id": "207",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "6c616d07457e3bdb8021e00ac970fdc3d467383f650bc01cc676c0258ae56c7c"
+    },
+    {
+      "sample_id": "208",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "6c616d07457e3bdb8021e00ac970fdc3d467383f650bc01cc676c0258ae56c7c"
+    },
+    {
+      "sample_id": "209",
+      "task": "experiment_proposal",
+      "n_images": 1,
+      "group_id": "6c616d07457e3bdb8021e00ac970fdc3d467383f650bc01cc676c0258ae56c7c"
+    },
+    {
+      "sample_id": "210",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "6c616d07457e3bdb8021e00ac970fdc3d467383f650bc01cc676c0258ae56c7c"
+    },
+    {
+      "sample_id": "211",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "6c616d07457e3bdb8021e00ac970fdc3d467383f650bc01cc676c0258ae56c7c"
+    },
+    {
+      "sample_id": "212",
+      "task": "experiment_proposal",
+      "n_images": 1,
+      "group_id": "6c616d07457e3bdb8021e00ac970fdc3d467383f650bc01cc676c0258ae56c7c"
+    },
+    {
+      "sample_id": "213",
+      "task": "experiment_proposal",
+      "n_images": 1,
+      "group_id": "6c616d07457e3bdb8021e00ac970fdc3d467383f650bc01cc676c0258ae56c7c"
+    },
+    {
+      "sample_id": "214",
+      "task": "experiment_proposal",
+      "n_images": 1,
+      "group_id": "6c616d07457e3bdb8021e00ac970fdc3d467383f650bc01cc676c0258ae56c7c"
+    },
+    {
+      "sample_id": "221",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "2a3e0d2d512cd6b08bfcbbe5216b9cb22a1250646cf82d4dc9f8229e39b51fc5"
+    },
+    {
+      "sample_id": "223",
+      "task": "experiment_proposal",
+      "n_images": 1,
+      "group_id": "2a3e0d2d512cd6b08bfcbbe5216b9cb22a1250646cf82d4dc9f8229e39b51fc5"
+    },
+    {
+      "sample_id": "224",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "2a3e0d2d512cd6b08bfcbbe5216b9cb22a1250646cf82d4dc9f8229e39b51fc5"
+    },
+    {
+      "sample_id": "225",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "2a3e0d2d512cd6b08bfcbbe5216b9cb22a1250646cf82d4dc9f8229e39b51fc5"
+    },
+    {
+      "sample_id": "226",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "6277169526952942ae8fca2ce31c92acbd285c73f8b6aff65525d591669709af"
+    },
+    {
+      "sample_id": "227",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "6277169526952942ae8fca2ce31c92acbd285c73f8b6aff65525d591669709af"
+    },
+    {
+      "sample_id": "228",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "6277169526952942ae8fca2ce31c92acbd285c73f8b6aff65525d591669709af"
+    },
+    {
+      "sample_id": "229",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "6277169526952942ae8fca2ce31c92acbd285c73f8b6aff65525d591669709af"
+    },
+    {
+      "sample_id": "230",
+      "task": "experiment_proposal",
+      "n_images": 1,
+      "group_id": "6277169526952942ae8fca2ce31c92acbd285c73f8b6aff65525d591669709af"
+    },
+    {
+      "sample_id": "231",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "6277169526952942ae8fca2ce31c92acbd285c73f8b6aff65525d591669709af"
+    },
+    {
+      "sample_id": "232",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "6277169526952942ae8fca2ce31c92acbd285c73f8b6aff65525d591669709af"
+    },
+    {
+      "sample_id": "242",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "adccc6e3962faec8781cb633966587434262d0bef58e020a756db6ad9d2e5b0a"
+    },
+    {
+      "sample_id": "243",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "adccc6e3962faec8781cb633966587434262d0bef58e020a756db6ad9d2e5b0a"
+    },
+    {
+      "sample_id": "244",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "adccc6e3962faec8781cb633966587434262d0bef58e020a756db6ad9d2e5b0a"
+    },
+    {
+      "sample_id": "245",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "adccc6e3962faec8781cb633966587434262d0bef58e020a756db6ad9d2e5b0a"
+    },
+    {
+      "sample_id": "246",
+      "task": "experiment_proposal",
+      "n_images": 1,
+      "group_id": "adccc6e3962faec8781cb633966587434262d0bef58e020a756db6ad9d2e5b0a"
+    },
+    {
+      "sample_id": "331",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "f8ac21bf5b93d7882eedceeb78170c666fd3a8295aa944f153d2f8dcaaa6e5e9"
+    },
+    {
+      "sample_id": "332",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "f8ac21bf5b93d7882eedceeb78170c666fd3a8295aa944f153d2f8dcaaa6e5e9"
+    },
+    {
+      "sample_id": "333",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "f8ac21bf5b93d7882eedceeb78170c666fd3a8295aa944f153d2f8dcaaa6e5e9"
+    },
+    {
+      "sample_id": "334",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "f8ac21bf5b93d7882eedceeb78170c666fd3a8295aa944f153d2f8dcaaa6e5e9"
+    },
+    {
+      "sample_id": "335",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "f8ac21bf5b93d7882eedceeb78170c666fd3a8295aa944f153d2f8dcaaa6e5e9"
+    },
+    {
+      "sample_id": "345",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "a37592f00fe3ed227909376d237744a055ae27cb0cfd5b29d6c54b820b886bb0"
+    },
+    {
+      "sample_id": "346",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "a37592f00fe3ed227909376d237744a055ae27cb0cfd5b29d6c54b820b886bb0"
+    },
+    {
+      "sample_id": "347",
+      "task": "experiment_proposal",
+      "n_images": 1,
+      "group_id": "a37592f00fe3ed227909376d237744a055ae27cb0cfd5b29d6c54b820b886bb0"
+    },
+    {
+      "sample_id": "348",
+      "task": "experiment_proposal",
+      "n_images": 1,
+      "group_id": "a37592f00fe3ed227909376d237744a055ae27cb0cfd5b29d6c54b820b886bb0"
+    },
+    {
+      "sample_id": "361",
+      "task": "perception",
+      "n_images": 2,
+      "group_id": "137f93ea9304cd1e1f113c13f113d27d7079ed720c29b8f151d3e1a0e2a714e2"
+    },
+    {
+      "sample_id": "363",
+      "task": "hypothesis_gen",
+      "n_images": 2,
+      "group_id": "137f93ea9304cd1e1f113c13f113d27d7079ed720c29b8f151d3e1a0e2a714e2"
+    },
+    {
+      "sample_id": "364",
+      "task": "experiment_proposal",
+      "n_images": 2,
+      "group_id": "137f93ea9304cd1e1f113c13f113d27d7079ed720c29b8f151d3e1a0e2a714e2"
+    },
+    {
+      "sample_id": "365",
+      "task": "experiment_proposal",
+      "n_images": 2,
+      "group_id": "137f93ea9304cd1e1f113c13f113d27d7079ed720c29b8f151d3e1a0e2a714e2"
+    },
+    {
+      "sample_id": "385",
+      "task": "perception",
+      "n_images": 3,
+      "group_id": "65e0188bfbb9dba74093be1f51097f3accbab399d5ae2bc7421ad396e6ee7a13"
+    },
+    {
+      "sample_id": "386",
+      "task": "perception",
+      "n_images": 3,
+      "group_id": "65e0188bfbb9dba74093be1f51097f3accbab399d5ae2bc7421ad396e6ee7a13"
+    },
+    {
+      "sample_id": "389",
+      "task": "hypothesis_gen",
+      "n_images": 3,
+      "group_id": "65e0188bfbb9dba74093be1f51097f3accbab399d5ae2bc7421ad396e6ee7a13"
+    },
+    {
+      "sample_id": "390",
+      "task": "hypothesis_gen",
+      "n_images": 3,
+      "group_id": "65e0188bfbb9dba74093be1f51097f3accbab399d5ae2bc7421ad396e6ee7a13"
+    },
+    {
+      "sample_id": "4",
+      "task": "experiment_proposal",
+      "n_images": 1,
+      "group_id": "fa4257501f3cb0bae6b51ac75d08c2d2cd6b22112b86308680c2be21cd9a6ef7"
+    },
+    {
+      "sample_id": "426",
+      "task": "perception",
+      "n_images": 6,
+      "group_id": "8b4273b12144596e0b5ea25314ac7951b388cc30cff5b6d1f5450d95bd5b176d"
+    },
+    {
+      "sample_id": "427",
+      "task": "experiment_proposal",
+      "n_images": 6,
+      "group_id": "8b4273b12144596e0b5ea25314ac7951b388cc30cff5b6d1f5450d95bd5b176d"
+    },
+    {
+      "sample_id": "428",
+      "task": "experiment_proposal",
+      "n_images": 6,
+      "group_id": "8b4273b12144596e0b5ea25314ac7951b388cc30cff5b6d1f5450d95bd5b176d"
+    },
+    {
+      "sample_id": "429",
+      "task": "hypothesis_gen",
+      "n_images": 6,
+      "group_id": "8b4273b12144596e0b5ea25314ac7951b388cc30cff5b6d1f5450d95bd5b176d"
+    },
+    {
+      "sample_id": "430",
+      "task": "experiment_proposal",
+      "n_images": 6,
+      "group_id": "8b4273b12144596e0b5ea25314ac7951b388cc30cff5b6d1f5450d95bd5b176d"
+    },
+    {
+      "sample_id": "431",
+      "task": "perception",
+      "n_images": 3,
+      "group_id": "615cfc75ab2c39db2bbc56e8974b41ebb1bd7e55dea6e2adba5078fe5808e0f9"
+    },
+    {
+      "sample_id": "432",
+      "task": "hypothesis_gen",
+      "n_images": 3,
+      "group_id": "615cfc75ab2c39db2bbc56e8974b41ebb1bd7e55dea6e2adba5078fe5808e0f9"
+    },
+    {
+      "sample_id": "433",
+      "task": "experiment_proposal",
+      "n_images": 3,
+      "group_id": "615cfc75ab2c39db2bbc56e8974b41ebb1bd7e55dea6e2adba5078fe5808e0f9"
+    },
+    {
+      "sample_id": "434",
+      "task": "hypothesis_gen",
+      "n_images": 3,
+      "group_id": "615cfc75ab2c39db2bbc56e8974b41ebb1bd7e55dea6e2adba5078fe5808e0f9"
+    },
+    {
+      "sample_id": "475",
+      "task": "perception",
+      "n_images": 4,
+      "group_id": "5381adcd6cbecc286e927a89f2e0f43e4324ad9274f9b915d41893cbc753760e"
+    },
+    {
+      "sample_id": "476",
+      "task": "hypothesis_gen",
+      "n_images": 4,
+      "group_id": "5381adcd6cbecc286e927a89f2e0f43e4324ad9274f9b915d41893cbc753760e"
+    },
+    {
+      "sample_id": "477",
+      "task": "perception",
+      "n_images": 4,
+      "group_id": "5381adcd6cbecc286e927a89f2e0f43e4324ad9274f9b915d41893cbc753760e"
+    },
+    {
+      "sample_id": "478",
+      "task": "hypothesis_gen",
+      "n_images": 4,
+      "group_id": "5381adcd6cbecc286e927a89f2e0f43e4324ad9274f9b915d41893cbc753760e"
+    },
+    {
+      "sample_id": "479",
+      "task": "hypothesis_gen",
+      "n_images": 4,
+      "group_id": "5381adcd6cbecc286e927a89f2e0f43e4324ad9274f9b915d41893cbc753760e"
+    },
+    {
+      "sample_id": "485",
+      "task": "hypothesis_gen",
+      "n_images": 2,
+      "group_id": "344404d5ebb7e013bf5ccf7184bc39044510e551dfbe8e90680062c4c30800dc"
+    },
+    {
+      "sample_id": "486",
+      "task": "hypothesis_gen",
+      "n_images": 2,
+      "group_id": "344404d5ebb7e013bf5ccf7184bc39044510e551dfbe8e90680062c4c30800dc"
+    },
+    {
+      "sample_id": "487",
+      "task": "hypothesis_gen",
+      "n_images": 2,
+      "group_id": "344404d5ebb7e013bf5ccf7184bc39044510e551dfbe8e90680062c4c30800dc"
+    },
+    {
+      "sample_id": "488",
+      "task": "experiment_proposal",
+      "n_images": 2,
+      "group_id": "344404d5ebb7e013bf5ccf7184bc39044510e551dfbe8e90680062c4c30800dc"
+    },
+    {
+      "sample_id": "489",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "630dfddb3e2ea646c8274e350c355a95502447806bf9dd09b7585e63d980a6d9"
+    },
+    {
+      "sample_id": "490",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "630dfddb3e2ea646c8274e350c355a95502447806bf9dd09b7585e63d980a6d9"
+    },
+    {
+      "sample_id": "491",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "630dfddb3e2ea646c8274e350c355a95502447806bf9dd09b7585e63d980a6d9"
+    },
+    {
+      "sample_id": "492",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "630dfddb3e2ea646c8274e350c355a95502447806bf9dd09b7585e63d980a6d9"
+    },
+    {
+      "sample_id": "493",
+      "task": "experiment_proposal",
+      "n_images": 1,
+      "group_id": "630dfddb3e2ea646c8274e350c355a95502447806bf9dd09b7585e63d980a6d9"
+    },
+    {
+      "sample_id": "494",
+      "task": "perception",
+      "n_images": 3,
+      "group_id": "b3108f7f083dfc045e849233a9dab27a1d5ed1a88105430e0eb90a42b78122d4"
+    },
+    {
+      "sample_id": "495",
+      "task": "hypothesis_gen",
+      "n_images": 3,
+      "group_id": "b3108f7f083dfc045e849233a9dab27a1d5ed1a88105430e0eb90a42b78122d4"
+    },
+    {
+      "sample_id": "496",
+      "task": "perception",
+      "n_images": 3,
+      "group_id": "b3108f7f083dfc045e849233a9dab27a1d5ed1a88105430e0eb90a42b78122d4"
+    },
+    {
+      "sample_id": "497",
+      "task": "perception",
+      "n_images": 3,
+      "group_id": "b3108f7f083dfc045e849233a9dab27a1d5ed1a88105430e0eb90a42b78122d4"
+    },
+    {
+      "sample_id": "498",
+      "task": "hypothesis_gen",
+      "n_images": 3,
+      "group_id": "b3108f7f083dfc045e849233a9dab27a1d5ed1a88105430e0eb90a42b78122d4"
+    },
+    {
+      "sample_id": "508",
+      "task": "perception",
+      "n_images": 2,
+      "group_id": "974f1a695ade0b56a86a975100ea74dcbd08332edd8008047afa6ef399928444"
+    },
+    {
+      "sample_id": "509",
+      "task": "hypothesis_gen",
+      "n_images": 2,
+      "group_id": "974f1a695ade0b56a86a975100ea74dcbd08332edd8008047afa6ef399928444"
+    },
+    {
+      "sample_id": "510",
+      "task": "hypothesis_gen",
+      "n_images": 2,
+      "group_id": "974f1a695ade0b56a86a975100ea74dcbd08332edd8008047afa6ef399928444"
+    },
+    {
+      "sample_id": "511",
+      "task": "hypothesis_gen",
+      "n_images": 2,
+      "group_id": "974f1a695ade0b56a86a975100ea74dcbd08332edd8008047afa6ef399928444"
+    },
+    {
+      "sample_id": "512",
+      "task": "experiment_proposal",
+      "n_images": 2,
+      "group_id": "974f1a695ade0b56a86a975100ea74dcbd08332edd8008047afa6ef399928444"
+    },
+    {
+      "sample_id": "548",
+      "task": "hypothesis_gen",
+      "n_images": 2,
+      "group_id": "662c6573cdd570ff740724ecfe2ac6ed2ccb087b0c23ac337eaaf70f4f13649c"
+    },
+    {
+      "sample_id": "549",
+      "task": "hypothesis_gen",
+      "n_images": 2,
+      "group_id": "662c6573cdd570ff740724ecfe2ac6ed2ccb087b0c23ac337eaaf70f4f13649c"
+    },
+    {
+      "sample_id": "561",
+      "task": "perception",
+      "n_images": 2,
+      "group_id": "d6c1837f8813d9c2e474958e3c1e953950a279dfe2f4e2fef0c6f0ae555221ee"
+    },
+    {
+      "sample_id": "562",
+      "task": "hypothesis_gen",
+      "n_images": 2,
+      "group_id": "d6c1837f8813d9c2e474958e3c1e953950a279dfe2f4e2fef0c6f0ae555221ee"
+    },
+    {
+      "sample_id": "563",
+      "task": "hypothesis_gen",
+      "n_images": 2,
+      "group_id": "d6c1837f8813d9c2e474958e3c1e953950a279dfe2f4e2fef0c6f0ae555221ee"
+    },
+    {
+      "sample_id": "564",
+      "task": "hypothesis_gen",
+      "n_images": 2,
+      "group_id": "d6c1837f8813d9c2e474958e3c1e953950a279dfe2f4e2fef0c6f0ae555221ee"
+    },
+    {
+      "sample_id": "565",
+      "task": "experiment_proposal",
+      "n_images": 2,
+      "group_id": "d6c1837f8813d9c2e474958e3c1e953950a279dfe2f4e2fef0c6f0ae555221ee"
+    },
+    {
+      "sample_id": "600",
+      "task": "hypothesis_gen",
+      "n_images": 2,
+      "group_id": "b387e76abd266bb303dbd619f7e67cd4748da608376115065ec1e7a7f5effd49"
+    },
+    {
+      "sample_id": "601",
+      "task": "perception",
+      "n_images": 2,
+      "group_id": "b387e76abd266bb303dbd619f7e67cd4748da608376115065ec1e7a7f5effd49"
+    },
+    {
+      "sample_id": "602",
+      "task": "perception",
+      "n_images": 2,
+      "group_id": "b387e76abd266bb303dbd619f7e67cd4748da608376115065ec1e7a7f5effd49"
+    },
+    {
+      "sample_id": "603",
+      "task": "perception",
+      "n_images": 2,
+      "group_id": "b387e76abd266bb303dbd619f7e67cd4748da608376115065ec1e7a7f5effd49"
+    },
+    {
+      "sample_id": "634",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "87381c6156617e39117bbcaef17554da7685c3b15a67c8c0fb0505a019efb293"
+    },
+    {
+      "sample_id": "635",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "87381c6156617e39117bbcaef17554da7685c3b15a67c8c0fb0505a019efb293"
+    },
+    {
+      "sample_id": "636",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "87381c6156617e39117bbcaef17554da7685c3b15a67c8c0fb0505a019efb293"
+    },
+    {
+      "sample_id": "637",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "87381c6156617e39117bbcaef17554da7685c3b15a67c8c0fb0505a019efb293"
+    },
+    {
+      "sample_id": "638",
+      "task": "experiment_proposal",
+      "n_images": 1,
+      "group_id": "87381c6156617e39117bbcaef17554da7685c3b15a67c8c0fb0505a019efb293"
+    },
+    {
+      "sample_id": "639",
+      "task": "experiment_proposal",
+      "n_images": 1,
+      "group_id": "87381c6156617e39117bbcaef17554da7685c3b15a67c8c0fb0505a019efb293"
+    },
+    {
+      "sample_id": "640",
+      "task": "experiment_proposal",
+      "n_images": 1,
+      "group_id": "87381c6156617e39117bbcaef17554da7685c3b15a67c8c0fb0505a019efb293"
+    },
+    {
+      "sample_id": "641",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "87381c6156617e39117bbcaef17554da7685c3b15a67c8c0fb0505a019efb293"
+    },
+    {
+      "sample_id": "642",
+      "task": "experiment_proposal",
+      "n_images": 1,
+      "group_id": "87381c6156617e39117bbcaef17554da7685c3b15a67c8c0fb0505a019efb293"
+    },
+    {
+      "sample_id": "643",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "589598fa8d7bc184a1ec0eb0800479708b11e093db04c77091656d9daa02a67d"
+    },
+    {
+      "sample_id": "644",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "589598fa8d7bc184a1ec0eb0800479708b11e093db04c77091656d9daa02a67d"
+    },
+    {
+      "sample_id": "645",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "589598fa8d7bc184a1ec0eb0800479708b11e093db04c77091656d9daa02a67d"
+    },
+    {
+      "sample_id": "646",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "589598fa8d7bc184a1ec0eb0800479708b11e093db04c77091656d9daa02a67d"
+    },
+    {
+      "sample_id": "647",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "589598fa8d7bc184a1ec0eb0800479708b11e093db04c77091656d9daa02a67d"
+    },
+    {
+      "sample_id": "648",
+      "task": "perception",
+      "n_images": 2,
+      "group_id": "75e834c416a4aeb40264b4bb310326c1acf6741aa1af7e9f31074818181c856e"
+    },
+    {
+      "sample_id": "649",
+      "task": "perception",
+      "n_images": 2,
+      "group_id": "75e834c416a4aeb40264b4bb310326c1acf6741aa1af7e9f31074818181c856e"
+    },
+    {
+      "sample_id": "650",
+      "task": "perception",
+      "n_images": 2,
+      "group_id": "75e834c416a4aeb40264b4bb310326c1acf6741aa1af7e9f31074818181c856e"
+    },
+    {
+      "sample_id": "651",
+      "task": "perception",
+      "n_images": 2,
+      "group_id": "75e834c416a4aeb40264b4bb310326c1acf6741aa1af7e9f31074818181c856e"
+    },
+    {
+      "sample_id": "652",
+      "task": "perception",
+      "n_images": 2,
+      "group_id": "75e834c416a4aeb40264b4bb310326c1acf6741aa1af7e9f31074818181c856e"
+    },
+    {
+      "sample_id": "665",
+      "task": "perception",
+      "n_images": 2,
+      "group_id": "1c49d1f543e98ef8525f0ae80a75a002c10658529605c9f2d2d4ced15955e3ad"
+    },
+    {
+      "sample_id": "666",
+      "task": "experiment_proposal",
+      "n_images": 2,
+      "group_id": "1c49d1f543e98ef8525f0ae80a75a002c10658529605c9f2d2d4ced15955e3ad"
+    },
+    {
+      "sample_id": "667",
+      "task": "experiment_proposal",
+      "n_images": 2,
+      "group_id": "1c49d1f543e98ef8525f0ae80a75a002c10658529605c9f2d2d4ced15955e3ad"
+    },
+    {
+      "sample_id": "708",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "05d4e9a2b334479ce12dbbb6de2e2b30dee415c4dddb203df7ff8c013f8570d4"
+    },
+    {
+      "sample_id": "709",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "05d4e9a2b334479ce12dbbb6de2e2b30dee415c4dddb203df7ff8c013f8570d4"
+    },
+    {
+      "sample_id": "714",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "d0827624089303c04ba2b49d7ca202606cf0c940b5ab06f768fbc10bcdf2b29c"
+    },
+    {
+      "sample_id": "715",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "d0827624089303c04ba2b49d7ca202606cf0c940b5ab06f768fbc10bcdf2b29c"
+    },
+    {
+      "sample_id": "716",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "d0827624089303c04ba2b49d7ca202606cf0c940b5ab06f768fbc10bcdf2b29c"
+    },
+    {
+      "sample_id": "717",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "d0827624089303c04ba2b49d7ca202606cf0c940b5ab06f768fbc10bcdf2b29c"
+    },
+    {
+      "sample_id": "718",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "d0827624089303c04ba2b49d7ca202606cf0c940b5ab06f768fbc10bcdf2b29c"
+    },
+    {
+      "sample_id": "719",
+      "task": "experiment_proposal",
+      "n_images": 1,
+      "group_id": "d0827624089303c04ba2b49d7ca202606cf0c940b5ab06f768fbc10bcdf2b29c"
+    },
+    {
+      "sample_id": "720",
+      "task": "experiment_proposal",
+      "n_images": 1,
+      "group_id": "d0827624089303c04ba2b49d7ca202606cf0c940b5ab06f768fbc10bcdf2b29c"
+    },
+    {
+      "sample_id": "725",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "a94d080e5ee4ffb8b8880544199584c894afab1b0729f6d029d69dd691eeb1cd"
+    },
+    {
+      "sample_id": "726",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "a94d080e5ee4ffb8b8880544199584c894afab1b0729f6d029d69dd691eeb1cd"
+    },
+    {
+      "sample_id": "727",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "a94d080e5ee4ffb8b8880544199584c894afab1b0729f6d029d69dd691eeb1cd"
+    },
+    {
+      "sample_id": "728",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "a94d080e5ee4ffb8b8880544199584c894afab1b0729f6d029d69dd691eeb1cd"
+    },
+    {
+      "sample_id": "729",
+      "task": "experiment_proposal",
+      "n_images": 1,
+      "group_id": "a94d080e5ee4ffb8b8880544199584c894afab1b0729f6d029d69dd691eeb1cd"
+    },
+    {
+      "sample_id": "741",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "bc01f2832f6bf33f666043fdba019d86142013d333165aa44f24f1db623050da"
+    },
+    {
+      "sample_id": "742",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "bc01f2832f6bf33f666043fdba019d86142013d333165aa44f24f1db623050da"
+    },
+    {
+      "sample_id": "743",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "bc01f2832f6bf33f666043fdba019d86142013d333165aa44f24f1db623050da"
+    },
+    {
+      "sample_id": "744",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "bc01f2832f6bf33f666043fdba019d86142013d333165aa44f24f1db623050da"
+    },
+    {
+      "sample_id": "748",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "c7295c44ab791dcf86ad808473207af9c75a0407124619d7cd1aa4c8d5e0a37e"
+    },
+    {
+      "sample_id": "749",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "c7295c44ab791dcf86ad808473207af9c75a0407124619d7cd1aa4c8d5e0a37e"
+    },
+    {
+      "sample_id": "767",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "9e6d80446225dd1f94e996cbf4afdc157fd9ac03cbe37d5d6869a64fe7994bec"
+    },
+    {
+      "sample_id": "768",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "9e6d80446225dd1f94e996cbf4afdc157fd9ac03cbe37d5d6869a64fe7994bec"
+    },
+    {
+      "sample_id": "769",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "9e6d80446225dd1f94e996cbf4afdc157fd9ac03cbe37d5d6869a64fe7994bec"
+    },
+    {
+      "sample_id": "770",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "9e6d80446225dd1f94e996cbf4afdc157fd9ac03cbe37d5d6869a64fe7994bec"
+    },
+    {
+      "sample_id": "771",
+      "task": "experiment_proposal",
+      "n_images": 1,
+      "group_id": "9e6d80446225dd1f94e996cbf4afdc157fd9ac03cbe37d5d6869a64fe7994bec"
+    },
+    {
+      "sample_id": "778",
+      "task": "perception",
+      "n_images": 6,
+      "group_id": "76f839ad3b562f36f42f2a372d75aac47cdca9cd0915412bb51d1f001f19cd5b"
+    },
+    {
+      "sample_id": "779",
+      "task": "perception",
+      "n_images": 6,
+      "group_id": "76f839ad3b562f36f42f2a372d75aac47cdca9cd0915412bb51d1f001f19cd5b"
+    },
+    {
+      "sample_id": "780",
+      "task": "perception",
+      "n_images": 6,
+      "group_id": "76f839ad3b562f36f42f2a372d75aac47cdca9cd0915412bb51d1f001f19cd5b"
+    },
+    {
+      "sample_id": "781",
+      "task": "perception",
+      "n_images": 6,
+      "group_id": "76f839ad3b562f36f42f2a372d75aac47cdca9cd0915412bb51d1f001f19cd5b"
+    },
+    {
+      "sample_id": "782",
+      "task": "experiment_proposal",
+      "n_images": 6,
+      "group_id": "76f839ad3b562f36f42f2a372d75aac47cdca9cd0915412bb51d1f001f19cd5b"
+    },
+    {
+      "sample_id": "829",
+      "task": "perception",
+      "n_images": 2,
+      "group_id": "df59bfa84f877b42b2b0d28c62fcdcf9cae7f080e1ffc2391d18b9f7921a6cd0"
+    },
+    {
+      "sample_id": "830",
+      "task": "perception",
+      "n_images": 2,
+      "group_id": "df59bfa84f877b42b2b0d28c62fcdcf9cae7f080e1ffc2391d18b9f7921a6cd0"
+    },
+    {
+      "sample_id": "831",
+      "task": "hypothesis_gen",
+      "n_images": 2,
+      "group_id": "df59bfa84f877b42b2b0d28c62fcdcf9cae7f080e1ffc2391d18b9f7921a6cd0"
+    },
+    {
+      "sample_id": "832",
+      "task": "hypothesis_gen",
+      "n_images": 2,
+      "group_id": "df59bfa84f877b42b2b0d28c62fcdcf9cae7f080e1ffc2391d18b9f7921a6cd0"
+    },
+    {
+      "sample_id": "833",
+      "task": "experiment_proposal",
+      "n_images": 2,
+      "group_id": "df59bfa84f877b42b2b0d28c62fcdcf9cae7f080e1ffc2391d18b9f7921a6cd0"
+    },
+    {
+      "sample_id": "848",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "5e935469b5450a7191a662d566eaf599f36ea77c52096be26619e94143987674"
+    },
+    {
+      "sample_id": "849",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "5e935469b5450a7191a662d566eaf599f36ea77c52096be26619e94143987674"
+    },
+    {
+      "sample_id": "850",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "5e935469b5450a7191a662d566eaf599f36ea77c52096be26619e94143987674"
+    },
+    {
+      "sample_id": "851",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "5e935469b5450a7191a662d566eaf599f36ea77c52096be26619e94143987674"
+    },
+    {
+      "sample_id": "869",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "2da16280dc3fa05aa49e9fd421866b9a0c02aedff4eb0bee2da850970e8e57d5"
+    },
+    {
+      "sample_id": "870",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "2da16280dc3fa05aa49e9fd421866b9a0c02aedff4eb0bee2da850970e8e57d5"
+    },
+    {
+      "sample_id": "871",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "2da16280dc3fa05aa49e9fd421866b9a0c02aedff4eb0bee2da850970e8e57d5"
+    },
+    {
+      "sample_id": "872",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "2da16280dc3fa05aa49e9fd421866b9a0c02aedff4eb0bee2da850970e8e57d5"
+    },
+    {
+      "sample_id": "873",
+      "task": "experiment_proposal",
+      "n_images": 1,
+      "group_id": "2da16280dc3fa05aa49e9fd421866b9a0c02aedff4eb0bee2da850970e8e57d5"
+    },
+    {
+      "sample_id": "883",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "fabfd4ab0be8a40c4380f8edc69b75cfa6bfd5ff7aa8efdf361002aa237aa511"
+    },
+    {
+      "sample_id": "884",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "fabfd4ab0be8a40c4380f8edc69b75cfa6bfd5ff7aa8efdf361002aa237aa511"
+    },
+    {
+      "sample_id": "885",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "fabfd4ab0be8a40c4380f8edc69b75cfa6bfd5ff7aa8efdf361002aa237aa511"
+    },
+    {
+      "sample_id": "907",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "2e12b402cda79b898d8ec8012d5ef20e9db2eb7e8b59d0442486059421cf1e95"
+    },
+    {
+      "sample_id": "908",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "2e12b402cda79b898d8ec8012d5ef20e9db2eb7e8b59d0442486059421cf1e95"
+    },
+    {
+      "sample_id": "940",
+      "task": "hypothesis_gen",
+      "n_images": 3,
+      "group_id": "1394139bb864a689f9a59831ea702b8025402cd508fcfada0050666f851e4cfa"
+    },
+    {
+      "sample_id": "941",
+      "task": "hypothesis_gen",
+      "n_images": 3,
+      "group_id": "1394139bb864a689f9a59831ea702b8025402cd508fcfada0050666f851e4cfa"
+    },
+    {
+      "sample_id": "942",
+      "task": "experiment_proposal",
+      "n_images": 3,
+      "group_id": "1394139bb864a689f9a59831ea702b8025402cd508fcfada0050666f851e4cfa"
+    },
+    {
+      "sample_id": "943",
+      "task": "experiment_proposal",
+      "n_images": 3,
+      "group_id": "1394139bb864a689f9a59831ea702b8025402cd508fcfada0050666f851e4cfa"
+    },
+    {
+      "sample_id": "957",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "62e8699d06386a3cad257cd235c137e983ec8960498669a1274f4cff89dc2cdd"
+    },
+    {
+      "sample_id": "958",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "62e8699d06386a3cad257cd235c137e983ec8960498669a1274f4cff89dc2cdd"
+    },
+    {
+      "sample_id": "959",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "62e8699d06386a3cad257cd235c137e983ec8960498669a1274f4cff89dc2cdd"
+    },
+    {
+      "sample_id": "960",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "62e8699d06386a3cad257cd235c137e983ec8960498669a1274f4cff89dc2cdd"
+    },
+    {
+      "sample_id": "961",
+      "task": "experiment_proposal",
+      "n_images": 1,
+      "group_id": "62e8699d06386a3cad257cd235c137e983ec8960498669a1274f4cff89dc2cdd"
+    },
+    {
+      "sample_id": "97",
+      "task": "hypothesis_gen",
+      "n_images": 1,
+      "group_id": "dee143302e1e96d6a35d7f42794552d2d28d9b2e058346da6c6324011b950385"
+    },
+    {
+      "sample_id": "98",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "dee143302e1e96d6a35d7f42794552d2d28d9b2e058346da6c6324011b950385"
+    },
+    {
+      "sample_id": "987",
+      "task": "perception",
+      "n_images": 2,
+      "group_id": "26c529cc91acb0f40e2f99b56eaf109290dc5d0c5d8a85511693cf1e3bf00143"
+    },
+    {
+      "sample_id": "988",
+      "task": "hypothesis_gen",
+      "n_images": 2,
+      "group_id": "26c529cc91acb0f40e2f99b56eaf109290dc5d0c5d8a85511693cf1e3bf00143"
+    },
+    {
+      "sample_id": "989",
+      "task": "experiment_proposal",
+      "n_images": 2,
+      "group_id": "26c529cc91acb0f40e2f99b56eaf109290dc5d0c5d8a85511693cf1e3bf00143"
+    },
+    {
+      "sample_id": "99",
+      "task": "perception",
+      "n_images": 1,
+      "group_id": "dee143302e1e96d6a35d7f42794552d2d28d9b2e058346da6c6324011b950385"
+    },
+    {
+      "sample_id": "990",
+      "task": "hypothesis_gen",
+      "n_images": 2,
+      "group_id": "26c529cc91acb0f40e2f99b56eaf109290dc5d0c5d8a85511693cf1e3bf00143"
+    },
+    {
+      "sample_id": "991",
+      "task": "experiment_proposal",
+      "n_images": 2,
+      "group_id": "26c529cc91acb0f40e2f99b56eaf109290dc5d0c5d8a85511693cf1e3bf00143"
+    }
+  ],
+  "summary": {
+    "n_samples": 206,
+    "n_groups": 45,
+    "task_counts": {
+      "experiment_proposal": 46,
+      "hypothesis_gen": 80,
+      "perception": 80
+    },
+    "single_image": 120,
+    "multi_image": 86,
+    "image_references": 377
+  },
+  "selection_id": "af6c98f87e38dd36ba9d0cb54d9c62cd355c8ee1322f2e37f78e10ab6f3be859"
+}

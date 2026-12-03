@@ -1,0 +1,10 @@
+{
+  "extends": "pilot.json",
+  "data": {
+    "sample_manifest": "configs/samples/development206-v1.json"
+  },
+  "input_audit": "outputs/input-audit/development206-v1-pillow123/audit.json",
+  "reference_input_audit": "outputs/input-audit/pilot50-v1/audit.json",
+  "output_dir": "outputs/development206-v1-pillow123/forced_choice",
+  "cache_dir": "outputs/cache/development206-v1-pillow123"
+}

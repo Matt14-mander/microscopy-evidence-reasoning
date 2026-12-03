@@ -303,7 +303,7 @@ def plot_report(report, output):
         bars = ax.bar(x - .18, [m['accuracy'] * 100 for m in ms], .35, color="#247c8a", label="Accuracy (%)")
         conf = [m['mean_confidence'] * 100 if m['mean_confidence'] is not None else np.nan for m in ms]
         cbars = ax.bar(x + .18, conf, .35, color="#d79748", label="Mean verbal confidence (0-100)")
-        ax.bar_label(bars, labels=[f"{m['n_correct']}/{m['n']}\n{m['accuracy']*100:.0f}%" for m in ms], padding=3)
+        ax.bar_label(bars, labels=[f"{m['n_correct']}/{m['n']}\n{m['accuracy']*100:.1f}%" for m in ms], padding=3)
         ax.bar_label(cbars, labels=[_number(v) if math.isfinite(v) else "N/A" for v in conf], padding=3)
         ax.set(xticks=x, xticklabels=[ENGLISH[c] for c in CONDITIONS], ylim=(0, 110),
                ylabel="Percent / confidence score", title=title)
@@ -339,7 +339,16 @@ def plot_report(report, output):
                                   ("both_incorrect", "Both incorrect", "#c6cbd1")):
             values = np.array([m[key] for m in comps])
             bars = ax.barh(range(3), values, left=left, color=color, label=label)
-            ax.bar_label(bars, labels=[str(v) if v else "" for v in values], label_type="center", fontsize=9)
+            small = (values > 0) & (values < report['n_questions'] * .04)
+            ax.bar_label(bars, labels=[str(v) if v and not narrow else "" for v, narrow in zip(values, small)],
+                         label_type="center", fontsize=9)
+            # Small adjacent loss/gain segments need separate vertical label positions.
+            for bar, value, narrow in zip(bars, values, small):
+                if narrow:
+                    offset = -14 if key == 'condition_only_correct' else 14
+                    ax.annotate(str(value), (bar.get_x() + bar.get_width() / 2, bar.get_y() + bar.get_height() / 2),
+                                xytext=(0, offset), textcoords='offset points', ha='center', va='center', fontsize=9,
+                                arrowprops={'arrowstyle': '-', 'color': '#444444', 'linewidth': .6})
             left += values
         ax.set(yticks=range(3), yticklabels=[ENGLISH[c] for c in report['comparisons']],
                xlabel="Number of paired questions", title=title + "\nCorrectness transitions relative to baseline")

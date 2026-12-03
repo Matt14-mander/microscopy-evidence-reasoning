@@ -24,6 +24,31 @@ def audit_identity(config, selection):
             "conditions": config["conditions"], "seed": config["seed"]}
 
 
+def check_reference_audit(config, report, root, check_cases=True):
+    """Reject environment or shared-input drift before treating a run as an expansion."""
+    if not config.get("reference_input_audit"):
+        return None
+    path = Path(root) / config["reference_input_audit"]
+    reference = read_json(path)
+    if reference["status"] != "passed" or reference["failures"]:
+        raise ValueError("Reference input audit has not passed")
+    for key in ("split_id", "data_sha256", "model", "study_preprocessing", "conditions", "seed"):
+        if report["identity"][key] != reference["identity"][key]:
+            raise ValueError(f"Reference input configuration differs: {key}")
+    if report["processor"]["fingerprint"] != reference["processor"]["fingerprint"]:
+        raise ValueError("Reference processor fingerprint differs; restore the original package versions before expansion")
+    count = 0
+    if check_cases:
+        for sid, cases in reference["cases"].items():
+            for condition, expected in cases.items():
+                actual = report["cases"].get(sid, {}).get(condition)
+                if actual is None or any(actual[k] != expected[k] for k in ("image_hashes", "grids", "tensor_hashes", "study")):
+                    raise ValueError(f"Reference actual input differs: sample {sid}, condition {condition}")
+                count += 1
+    return {"sha256": file_digest(path), "processor_matches": True,
+            "shared_cases_verified": count, "cases_checked": check_cases}
+
+
 def unpack_image(pixels, grid, parameters):
     """Invert Qwen's packed spatial/temporal layout; return the first RGB float frame."""
     t, h, w = grid
@@ -82,6 +107,7 @@ def run_audit(config, output, root):
         **model["processor"]["parameters"])
     report = {"status": "running", "identity": audit_identity(config, selection),
               "processor": processor_report(processor, model), "cases": {}, "images": [], "failures": []}
+    check_reference_audit(config, report, root, check_cases=False)
     output.mkdir(parents=True)
     (output / "images").mkdir()
     write_json(output / "audit.json", report)
@@ -150,6 +176,9 @@ def run_audit(config, output, root):
             sections.append(f'<details><summary>Sample {html.escape(sample.sample_id)} — {len(source)} images</summary>{"".join(links)}</details>')
             write_json(output / "audit.json", report)
             print(f"Audited {len(report['cases'])}/{len(samples)} questions", flush=True)
+        reference_comparison = check_reference_audit(config, report, root)
+        if reference_comparison is not None:
+            report["reference_comparison"] = reference_comparison
         report["status"] = "passed" if not report["failures"] else "failed"
         report["summary"] = {"n_questions": len(samples), "n_conditions": 4, "n_images": len(report["images"]),
                              "n_pairs": len(samples) * 4, "n_degradation_checks": len(report["images"]) * 2,

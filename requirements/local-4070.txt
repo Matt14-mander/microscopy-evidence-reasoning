@@ -7,3 +7,5 @@ bitsandbytes==0.48.2
 datasets==4.3.0
 huggingface-hub==0.36.2
 hf-xet==1.7.0
+# Study resizing is pixel-sensitive; keep this in the project venv, not inherited globally.
+Pillow==12.3.0

@@ -1,0 +1,4 @@
+﻿condition,n_pairs,n_groups,baseline_minus_condition_pp,ci_status,both_correct,baseline_only_correct,condition_only_correct,both_incorrect,n_both_answered,n_answer_changed,ci95_low_pp,ci95_high_pp,raw_ci95_low_pp,raw_ci95_high_pp
+text_only,206,45,2.4271844660194173,percentile_group_bootstrap,95,8,3,100,206,17,-0.4761904761904762,5.584349352436074,-0.4761904761904762,5.584349352436074
+blur,206,45,2.912621359223301,percentile_group_bootstrap,96,7,1,102,206,14,0.0,5.941161776728131,0.0,5.941161776728131
+resolution,206,45,0.9708737864077669,percentile_group_bootstrap,100,3,1,102,206,8,-0.9708737864077669,2.898550724637681,-0.9708737864077669,2.898550724637681

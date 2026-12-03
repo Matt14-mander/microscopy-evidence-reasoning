@@ -1,0 +1,18 @@
+{
+  "status": "complete",
+  "figures": true,
+  "matplotlib_version": "3.11.2",
+  "artifacts_sha256": {
+    "accuracy_confidence.pdf": "acebc27f77d5aa5d476e067f2612c38d574f19967f4fbcd43e4f3482412bd77c",
+    "accuracy_confidence.png": "da6ed24d6fa33defd5e0cc87d4e2807ee4b7b6e586b0c73cb929207283937e28",
+    "correctness_transitions.pdf": "5b0914f884c73588882e7e9666feaef00e25afb352711e69d41024997710c1b2",
+    "correctness_transitions.png": "e1d25fdb5fb13e3b8bd4352e0c3d995d8564a1fcd45163d6d46e6e03a8a37406",
+    "paired.csv": "e90c47deff4880cbf23d400f7138e52d55a445c155d01814016f79f0975fce2c",
+    "paired_effects.pdf": "47b81338f269e376ecd9cb4c275acdb08ccdeeb4e406453ec7ec9db0ddfd889a",
+    "paired_effects.png": "647c63984b7c25d91957db791d7880a5e9d8577a877260240c64e16df9b23078",
+    "report.json": "9e89ce5f5a9b181177b043979107e1082ab6854af4599e518fced2deb7dcb555",
+    "report.md": "83badc41a75c84442764542723684e9fbf606f92b53f94d17cf8a41c0d132483",
+    "summary.csv": "5ccf19b153e014624815b2afec5a0d632884a6ac40658e5d9c189d119d6b31e2",
+    "transitions.csv": "032c684ba1d7d698bdfa93765820e26d8f563ed9495944487ffa7b5e99939dd3"
+  }
+}

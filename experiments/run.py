@@ -63,10 +63,11 @@ def run_experiment(config, root=REPO, model=None):
         samples = apply_pilot(samples, selection, split_manifest)
     input_audit = None
     if "input_audit" in config:
-        from src.evaluation.input_audit import audit_identity
+        from src.evaluation.input_audit import audit_identity, check_reference_audit
         input_audit = read_json(_path(root, config["input_audit"]))
         if input_audit["status"] != "passed" or input_audit["identity"] != audit_identity(config, selection):
             raise ValueError("Input audit does not match this pilot configuration")
+        check_reference_audit(config, input_audit, root)
     limit = config["data"].get("limit")
     if limit is not None:
         if type(limit) is not int or limit <= 0:

@@ -1,0 +1,10 @@
+﻿cohort,condition,n_pairs,n_groups,baseline_minus_condition_pp,ci_status,both_correct,baseline_only_correct,condition_only_correct,both_incorrect,n_both_answered,n_answer_changed,ci95_low_pp,ci95_high_pp
+original,text_only,50,45,4.0,percentile_group_bootstrap,22,2,0,26,50,3,0.0,10.204081632653061
+original,blur,50,45,2.0,percentile_group_bootstrap,23,1,0,26,50,2,0.0,6.25
+original,resolution,50,45,0.0,degenerate_do_not_infer_equivalence,24,0,0,26,50,1,,
+added,text_only,156,45,1.9230769230769231,percentile_group_bootstrap,73,6,3,74,156,14,-1.36986301369863,5.7324840764331215
+added,blur,156,45,3.205128205128205,percentile_group_bootstrap,73,6,1,76,156,12,0.0,6.875000000000001
+added,resolution,156,45,1.282051282051282,percentile_group_bootstrap,76,3,1,76,156,7,-1.2660243489478322,3.821743064982075
+full,text_only,206,45,2.4271844660194173,percentile_group_bootstrap,95,8,3,100,206,17,-0.4761904761904762,5.584349352436074
+full,blur,206,45,2.912621359223301,percentile_group_bootstrap,96,7,1,102,206,14,0.0,5.941161776728131
+full,resolution,206,45,0.9708737864077669,percentile_group_bootstrap,100,3,1,102,206,8,-0.9708737864077669,2.898550724637681

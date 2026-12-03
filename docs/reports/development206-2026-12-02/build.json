@@ -1,0 +1,24 @@
+{
+  "status": "complete",
+  "artifacts_sha256": {
+    "cohort_comparison.pdf": "523fd5985bcff87644f58761c55ff1a03a6f00a7aba050806728bd0d3fd4e785",
+    "cohort_comparison.png": "6822ebe701b07167fd02e3df656277f23414a943ff288e9658411c69af4c7050",
+    "cohort_effects.csv": "e6cb1ac6290ba0464ad31296b673a22b0a2aa407bcee868446fbb7c6f2a3c61e",
+    "cohort_summary.csv": "b1afdf564d2eeb79fe6e815873e2fe7de25f8f99be4a49c9bddb3c84d29a37b3",
+    "expansion.json": "d13d4543af72c0de4008790f3ce67b4ca900a531c4527f6b315df58760421026",
+    "full/accuracy_confidence.pdf": "acebc27f77d5aa5d476e067f2612c38d574f19967f4fbcd43e4f3482412bd77c",
+    "full/accuracy_confidence.png": "da6ed24d6fa33defd5e0cc87d4e2807ee4b7b6e586b0c73cb929207283937e28",
+    "full/build.json": "2b75beff7176afa8a4096984eb0aa12bf7ebb09192d032c2f78a48f08e44cf8b",
+    "full/correctness_transitions.pdf": "5b0914f884c73588882e7e9666feaef00e25afb352711e69d41024997710c1b2",
+    "full/correctness_transitions.png": "e1d25fdb5fb13e3b8bd4352e0c3d995d8564a1fcd45163d6d46e6e03a8a37406",
+    "full/paired.csv": "e90c47deff4880cbf23d400f7138e52d55a445c155d01814016f79f0975fce2c",
+    "full/paired_effects.pdf": "47b81338f269e376ecd9cb4c275acdb08ccdeeb4e406453ec7ec9db0ddfd889a",
+    "full/paired_effects.png": "647c63984b7c25d91957db791d7880a5e9d8577a877260240c64e16df9b23078",
+    "full/report.json": "9e89ce5f5a9b181177b043979107e1082ab6854af4599e518fced2deb7dcb555",
+    "full/report.md": "83badc41a75c84442764542723684e9fbf606f92b53f94d17cf8a41c0d132483",
+    "full/summary.csv": "5ccf19b153e014624815b2afec5a0d632884a6ac40658e5d9c189d119d6b31e2",
+    "full/transitions.csv": "032c684ba1d7d698bdfa93765820e26d8f563ed9495944487ffa7b5e99939dd3",
+    "report.md": "1e67f84431ffabb3c5e26c41f557172538b6fe25d3412c79e05b4a2521132b44",
+    "rerun_comparison.csv": "08a8b01c8989d8c479c46eafbc3fb609119f868c4ad2254826adbfdccdb6aae2"
+  }
+}
