@@ -1,0 +1,21 @@
+{
+  "schema": "preprint-source-crosscheck-1",
+  "checked_on": "2026-12-03",
+  "scope": "Supplementary check of all three bioRxiv identifiers in the pinned source audit; published targets do not occur separately in that inventory. Existing group assignments remain unchanged.",
+  "aliases": {
+    "doi:10.1101/2024.03.18.585511": {
+      "canonical": "doi:10.1038/s41467-024-53030-w",
+      "evidence_url": "https://mbexc.uni-goettingen.de/literature/publications/924",
+      "publisher_url": "https://www.nature.com/articles/s41467-024-53030-w"
+    },
+    "doi:10.1101/2024.06.05.597552": {
+      "canonical": "doi:10.1038/s41556-024-01495-8",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/39209962/",
+      "publisher_url": "https://www.nature.com/articles/s41556-024-01495-8"
+    },
+    "doi:10.1101/2024.07.13.603322": {
+      "canonical": "doi:10.1073/pnas.2415233122",
+      "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/40067903/"
+    }
+  }
+}

@@ -61,7 +61,10 @@ def validate_condition(condition):
         if type(radius) not in (int, float) or not 0 < radius < float("inf"):
             raise ValueError("blur radius must be finite and positive")
     if kind == "resolution":
-        allowed.add("scale")
+        allowed |= {"scale", "downsample_resample", "upsample_resample"}
+        for key in ("downsample_resample", "upsample_resample"):
+            if key in condition and condition[key] not in {"bicubic", "lanczos"}:
+                raise ValueError(f"Unsupported {key}")
         scale = condition.get("scale", 0.5)
         if type(scale) not in (int, float) or not 0 < scale <= 1:
             raise ValueError("resolution scale must be in (0,1]")
@@ -99,7 +102,13 @@ def apply_condition(images, regions, condition, seed):
     elif kind == "resolution":
         scale = condition.get("scale", 0.5)
         small_sizes = [(max(1, round(image.width * scale)), max(1, round(image.height * scale))) for image in result]
-        result = [image.resize(small, Image.Resampling.LANCZOS).resize(image.size, Image.Resampling.BICUBIC)
+        down = condition.get("downsample_resample", "lanczos")
+        up = condition.get("upsample_resample", "bicubic")
+        result = [image.resize(small, Image.Resampling[down.upper()]).resize(image.size, Image.Resampling[up.upper()])
                   for image, small in zip(result, small_sizes)]
         metadata.update({"scale": scale, "downsampled_sizes": small_sizes, "restore_original_size": True})
+        # Keep historical defaults and metadata byte-for-byte compatible.
+        for key in ("downsample_resample", "upsample_resample"):
+            if key in condition:
+                metadata[key] = condition[key]
     return tuple(result), metadata

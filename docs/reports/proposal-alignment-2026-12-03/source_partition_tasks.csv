@@ -1,0 +1,10 @@
+﻿partition,task,n_questions
+dev,experiment_proposal,46
+dev,hypothesis_gen,80
+dev,perception,80
+test,experiment_proposal,58
+test,hypothesis_gen,105
+test,perception,114
+excluded,experiment_proposal,126
+excluded,hypothesis_gen,235
+excluded,perception,198

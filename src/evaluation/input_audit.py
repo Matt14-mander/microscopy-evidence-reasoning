@@ -18,9 +18,9 @@ from src.utils import digest, file_digest, image_digest, read_json, stable_seed,
 
 
 def audit_identity(config, selection):
-    return {"schema": "input-audit-1", "selection_id": selection["selection_id"],
+    return {"schema": "input-audit-1" if "study_preprocessing" in config else "input-audit-2", "selection_id": selection["selection_id"],
             "split_id": selection["split_id"], "data_sha256": selection["data_sha256"],
-            "model": config["model"], "study_preprocessing": config["study_preprocessing"],
+            "model": config["model"], "study_preprocessing": config.get("study_preprocessing"),
             "conditions": config["conditions"], "seed": config["seed"]}
 
 

@@ -127,8 +127,9 @@ class PilotTests(unittest.TestCase):
             config["study_preprocessing"] = load_config(REPO / "configs/experiments/pilot.json")["study_preprocessing"]
             config["input_audit"] = "audit.json"
             config["output_dir"] = "outputs/blocked"
-            write_json(root / "audit.json", {"status": "failed", "identity": {}})
-            with patch("experiments.run.create_model") as create:
-                with self.assertRaisesRegex(ValueError, "Input audit"):
-                    run_experiment(config, root)
-                create.assert_not_called()
+            for status in ("failed", "human_review_pending"):
+                write_json(root / "audit.json", {"status": status, "identity": {}})
+                with patch("experiments.run.create_model") as create:
+                    with self.assertRaisesRegex(ValueError, "Input audit"):
+                        run_experiment(config, root)
+                    create.assert_not_called()

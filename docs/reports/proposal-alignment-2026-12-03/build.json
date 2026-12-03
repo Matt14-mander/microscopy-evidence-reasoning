@@ -1,0 +1,12 @@
+{
+  "report_code_sha256": "48c578534eeb15c17201667a15c8e13dc11e910e4409d0bac5cc052ace58a782",
+  "artifacts_sha256": {
+    "actual_input_differences.pdf": "8a357791bbb9d0b171b4f6f13712e413b3deafad48c584a81e79e5e54ae6a455",
+    "actual_input_differences.png": "875693f8f805af25f5bcae45b1f184125c8b922d2bdb9bf10d987f29fecb9fd2",
+    "comparison_summary.csv": "fd076648997c2275cd89fd41b885e0afd3aa236700f7d3bc690be72f440a6e6f",
+    "comparisons.csv": "3687a044b1a9e9d323fd00b571e7a57418b26c43c888dfb33f155e61dea7205f",
+    "source_decisions.csv": "1af5b58713269db8e9ec8b2532081f4e61c628eb32a2739e03233defede4faf2",
+    "source_partition_tasks.csv": "08049c9b0e5bd24921d157434833d394316341836042c92046d7e8fdd89cc518",
+    "summary.json": "ad8f370caa76c0e1de4c38841a27bcb7b6db4c4363d9a0ac2c4257d1165961b0"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "extends": ["../base.json", "../models/local_4070.json", "../protocols/forced_choice.json"],
+  "data": {
+    "path": "data/microvqa/samples.jsonl",
+    "split_manifest": "configs/splits/microvqa-source-v1.json",
+    "partition": "dev",
+    "sample_manifest": "configs/samples/proposal50-v1.json",
+    "limit": null
+  },
+  "conditions": [
+    {"name": "baseline", "kind": "baseline"},
+    {"name": "text_only", "kind": "text_only"},
+    {"name": "blur_weak", "kind": "blur", "radius_fraction": 0.001953125},
+    {"name": "blur_strong", "kind": "blur", "radius_fraction": 0.005859375},
+    {"name": "resolution_weak", "kind": "resolution", "scale": 0.5, "downsample_resample": "bicubic", "upsample_resample": "bicubic"},
+    {"name": "resolution_strong", "kind": "resolution", "scale": 0.25, "downsample_resample": "bicubic", "upsample_resample": "bicubic"}
+  ],
+  "input_audit": "outputs/input-audit/proposal50-v1/audit.json",
+  "output_dir": "outputs/proposal50-v1/forced_choice",
+  "cache_dir": "outputs/cache/proposal50-v1"
+}

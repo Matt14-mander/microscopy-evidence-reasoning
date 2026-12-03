@@ -1,0 +1,165 @@
+{
+  "schema": "proposal-alignment-report-1",
+  "source": {
+    "n_samples": 1042,
+    "n_source_components": 164,
+    "n_components_merging_image_groups": 22,
+    "source_status_counts": {
+      "atlas_without_verified_specimen_identity": 148,
+      "contributor_owned_experiment_unspecified": 326,
+      "gtex_specimens_need_review": 5,
+      "missing_source": 5,
+      "paper_identifier": 558
+    },
+    "decision_counts": {
+      "eligible_paper_group": 277,
+      "historical_development_preserved": 206,
+      "source_component_touches_development": 153,
+      "unresolved_source_in_component": 406
+    },
+    "partitions": {
+      "dev": {
+        "n_questions": 206,
+        "n_groups": 41
+      },
+      "test": {
+        "n_questions": 277,
+        "n_groups": 48
+      },
+      "excluded": {
+        "n_questions": 559,
+        "n_groups": 87
+      }
+    }
+  },
+  "input": {
+    "n_questions": 50,
+    "n_source_groups": 41,
+    "n_conditions": 6,
+    "n_cases": 300,
+    "n_image_references": 90,
+    "n_solo_order_checks": 450,
+    "n_tensor_pair_checks": 540,
+    "n_identical_tensor_pairs": 0,
+    "n_low_mae_warnings": 144,
+    "processor_seconds_total": 7.375597900361754,
+    "processor_seconds_median": 0.01727315000607632,
+    "total_wall_seconds": 73.65302440000232,
+    "same_submitted_size_and_actual_grids": true,
+    "all_text_only_visual_tokens_zero": true,
+    "human_acceptance_established": false
+  },
+  "processor_fingerprint": "f642d39431063c430bbea471f06aa25c66face8d969d7d8132b30f52c2c2b75e",
+  "technical_status": "passed",
+  "status": "human_review_pending",
+  "human_review": {
+    "status": "pending",
+    "n_triplets": 180,
+    "n_source_groups": 41,
+    "n_independent_reviews_required": 2,
+    "acceptance_fraction_per_family": 0.8,
+    "n_completed_reviews": 0
+  },
+  "comparisons": [
+    {
+      "comparison": "baseline:blur_weak",
+      "n_image_references": 90,
+      "mae_0_255_min": 0.002150145687490822,
+      "mae_0_255_median": 0.8625399480600469,
+      "mae_0_255_max": 9.313871040391108,
+      "n_mae_below_1": 51,
+      "n_tensor_changed": 90,
+      "n_rounded_rgb_changed": 90
+    },
+    {
+      "comparison": "baseline:blur_strong",
+      "n_image_references": 90,
+      "mae_0_255_min": 0.02279518706118953,
+      "mae_0_255_median": 4.381956345120088,
+      "mae_0_255_max": 19.14525555032755,
+      "n_mae_below_1": 6,
+      "n_tensor_changed": 90,
+      "n_rounded_rgb_changed": 90
+    },
+    {
+      "comparison": "baseline:resolution_weak",
+      "n_image_references": 90,
+      "mae_0_255_min": 0.033873890978024325,
+      "mae_0_255_median": 1.2179976375248756,
+      "mae_0_255_max": 12.872933749251459,
+      "n_mae_below_1": 43,
+      "n_tensor_changed": 90,
+      "n_rounded_rgb_changed": 90
+    },
+    {
+      "comparison": "baseline:resolution_strong",
+      "n_image_references": 90,
+      "mae_0_255_min": 0.07602035848920743,
+      "mae_0_255_median": 3.5098171268536182,
+      "mae_0_255_max": 22.68590527156534,
+      "n_mae_below_1": 15,
+      "n_tensor_changed": 90,
+      "n_rounded_rgb_changed": 90
+    },
+    {
+      "comparison": "blur_weak:blur_strong",
+      "n_image_references": 90,
+      "mae_0_255_min": 0.0207786662172838,
+      "mae_0_255_median": 3.8265239026321565,
+      "mae_0_255_max": 14.57529474247084,
+      "n_mae_below_1": 8,
+      "n_tensor_changed": 90,
+      "n_rounded_rgb_changed": 90
+    },
+    {
+      "comparison": "resolution_weak:resolution_strong",
+      "n_image_references": 90,
+      "mae_0_255_min": 0.05745257937382153,
+      "mae_0_255_median": 2.729134607991854,
+      "mae_0_255_max": 13.593397697264585,
+      "n_mae_below_1": 21,
+      "n_tensor_changed": 90,
+      "n_rounded_rgb_changed": 90
+    }
+  ],
+  "visual_tokens_per_image_min_max": [
+    64,
+    256
+  ],
+  "visual_tokens_per_question_min_max": [
+    72,
+    1488
+  ],
+  "selection_id": "d2b304fd9c5847d09564fa9de2f44c92aa4d53519e7bc57f4938527a59d5fff1",
+  "split_id": "50429369f4e8f5905a9adfa00e311e430c1972be34c852bf1b1b1f231f151fe1",
+  "source_audit_provenance": {
+    "dataset_revision": "744d656b41f2d9f9bf8f229283271bd67ee782fd",
+    "parquet_sha256": {
+      "data\\test-00000-of-00005.parquet": "21b1695c58736d84a169825cca9c0e2bb7862acb4bea3cecb075aa5bdfa50219",
+      "data\\test-00001-of-00005.parquet": "68cfefa791139c1070eee48af7f1c8a1aa93e12336969073b422f60f5ff0fe0b",
+      "data\\test-00002-of-00005.parquet": "42c528fdcd023a6fa561f9043f90affec48f74ad96f6dcc4a2f76abadf6d8c3a",
+      "data\\test-00003-of-00005.parquet": "17a6ae3bfac9e4fdd1bd53dca010c23bca77a47c74bf4fda074375593ab66b0d",
+      "data\\test-00004-of-00005.parquet": "c0094d3383bf53498919357921b0ab593e7ed00760216760f4fe9d3239969ef5"
+    },
+    "data_sha256": "79e0208819e1b6b527d3328d1650945215a4ec7f62e2fbc092ec92cdacde6875",
+    "previous_split_sha256": "b26f9782f13f2d3c3cb8bbadb1b51057f33b2d34ea482dcc8758745b252b0232",
+    "aliases_sha256": "b96d89696e03a206fd6d9c4814cd8a381018791d8517c4043618ccff5459c2b3",
+    "code_sha256": "4af33301a7af11d59255d667f03a510ce6d01349299144d0682e9cc13d038804"
+  },
+  "input_provenance": {
+    "config_sha256": "7890e57e0483a217311395e8f9c061e387c1c442fdd82757768d8d43b74da712",
+    "source_split_sha256": "8c1cd296a85bc3e36f83cc78dce5f09c53187d90f26e2f12537c8ece4a83f016",
+    "code_sha256": {
+      "src/evaluation/proposal_input_audit.py": "ef817812591c8c03894f25c3600cfb79cb383a31e3a93b840ccb53dd0afc3d29",
+      "src/evaluation/input_audit.py": "1e93b2bddbb4d23c0807fccdb1171d141dcc6b6a730574c0727f18cc0a86eec7",
+      "src/models/local.py": "07569cab5dc60984e545e0b076f10c30aa2c5b5d26a8ac23f479a83e1345559c",
+      "src/models/preprocessing.py": "f0cc7491f7c7b88bc95e1eb1817c6ae85f06ad49e43834e8ba621c8f22130f66",
+      "src/perturbations/transforms.py": "dfe41248a9feae0d4f67de481e20c5271f735ed2be4d4d7f37f7c129ad03417d"
+    }
+  },
+  "audit_sha256": {
+    "source": "c4d480d11b8d4d651c52ea613b169e78a16722d44804367e92db559c72ec9ed9",
+    "input": "aa16ee83eda73d86701bcd160d68c945b2491d426046cea9cd3abed3841106b1"
+  },
+  "scope": "development input audit; source-identified candidate subset; no prediction outcomes or human acceptance inferred"
+}
